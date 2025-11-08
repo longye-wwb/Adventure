@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!162 &1
+EditorUserSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 4
+  m_ConfigSettings:
+    RecentlyUsedSceneGuid-0:
+      value: 5500040254510a5f555b0f7a1177064446154e7b287823607d2a4562e3b2373d
+      flags: 0
+    RecentlyUsedSceneGuid-1:
+      value: 070700530054085a0c595d7b14745a44454e4e7a287d703678781c60b5b0636a
+      flags: 0
+    RecentlyUsedSceneGuid-2:
+      value: 5201555454515e5f585b0a75117b0644144f49727a2d7461757e4d66b4b6353a
+      flags: 0
+    RecentlyUsedSceneGuid-3:
+      value: 055700575651515a5a56097b15200b444415197b2a7a20367a7f1e35e1b5306b
+      flags: 0
+    vcSharedLogLevel:
+      value: 0d5e400f0650
+      flags: 0
+  m_VCAutomaticAdd: 1
+  m_VCDebugCom: 0
+  m_VCDebugCmd: 0
+  m_VCDebugOut: 0
+  m_SemanticMergeMode: 2
+  m_DesiredImportWorkerCount: 8
+  m_StandbyImportWorkerCount: 2
+  m_IdleImportWorkerShutdownDelay: 60000
+  m_VCShowFailedCheckout: 1
+  m_VCOverwriteFailedCheckoutAssets: 1
+  m_VCProjectOverlayIcons: 1
+  m_VCHierarchyOverlayIcons: 1
+  m_VCOtherOverlayIcons: 1
+  m_VCAllowAsyncUpdate: 1
+  m_VCScanLocalPackagesOnConnect: 1
+  m_ArtifactGarbageCollection: 1

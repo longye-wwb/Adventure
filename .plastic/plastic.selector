@@ -1,0 +1,4 @@
+repository "Adventure@tj_longye0608@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
